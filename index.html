@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 隔空滚动网页</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/handpose"></script>
+</head>
+<body>
+
+    <div class="camera-box">
+        <video id="video" playsinline></video>
+        <canvas id="output"></canvas>
+        <div id="status">⏳ AI 初始化中...</div>
+    </div>
+
+    <div class="scroll-zone top-zone">
+        <span>👆 指尖停留此处 -> 向上滚动</span>
+    </div>
+
+    <div class="content">
+        <h1>🔮 AI 隔空滚动演示</h1>
+        <p class="intro">请举起你的手，伸出食指。</p>
+        <p class="intro">将手指移到屏幕 <b style="color:#4ecca3">最上方</b> 或 <b style="color:#ff6b6b">最下方</b> 的半透明区域。</p>
+        
+        <hr>
+        
+        <div id="dummy-text"></div>
+    </div>
+
+    <div class="scroll-zone bottom-zone">
+        <span>👇 指尖停留此处 -> 向下滚动</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
